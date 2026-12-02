@@ -102,6 +102,7 @@ h2{font-weight:900;font-stretch:80%;font-size:26px;margin:44px 0 12px;text-trans
 .dx .w,.dx .d{opacity:.55}
 .empty-list{color:var(--smoke);padding:16px 0;font-size:15px}
 footer{margin-top:48px;color:var(--smoke);font-size:13px;text-align:center}
+.j316{margin-top:16px;text-align:center}.j316 button{min-height:44px;padding:0 16px;background:none;border:0;color:var(--smoke);font:inherit;font-size:13px;cursor:pointer}.j316 p{margin:0 auto 8px;max-width:36ch;color:var(--smoke);font-size:13px;line-height:1.5}
 /* tap-to-pick calendar */
 .cal{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:12px}
 .cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-weight:800;font-size:16px}
@@ -254,10 +255,11 @@ html,body{overscroll-behavior-y:contain}
     <p class="msg" id="kMsg"></p>
   </div></div>
   <footer>Gold dots on the calendar are dates I'm already booked.</footer>
+  <div class="j316"><button type="button" id="j316-btn" aria-expanded="false" aria-controls="j316-text">John 3:16</button><p id="j316-text" hidden>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
 </main>
 <script>
 const CFG = {"booker": "LA, Jeff and Rusty", "eventName": "Run Club For MFs That Don't Run", "cities": ["St. Pete", "Tampa"], "every": [[3, "Every Wednesday", "19:00"], [6, "Every Saturday", "09:30"]], "defaultStart": "19:00", "headline": "Run Club", "mapsKey": "AIzaSyAJctUkAJCvC9fkdmvcJZA-vRRsoCzuCVc", "bias": [27.85, -82.6], "kitRef": "la", "team": ["LA", "Jeff", "Rusty"], "knownVenues": ["Topgolf St. Pete, 220 Carillon Pkwy, St. Petersburg, FL 33716", "The Patio Tampa, 421 S MacDill Ave, Tampa, FL 33609", "Benchmark International Arena, 401 Channelside Dr, Tampa, FL 33602", "DICK'S House of Sport (International Plaza), 2223 N Westshore Blvd, Tampa, FL 33607", "Oxford Exchange, 420 W Kennedy Blvd, Tampa, FL 33606", "SouthBar Tampa, 3703 Henderson Blvd, Tampa, FL 33609", "1920 Ybor, 1920 E 7th Ave, Tampa, FL 33605", "Yard House, 450 Channelside Dr, Tampa, FL 33602"]};   // this client's settings (filled in by booking/build.py)
-const VERSION = '20261125-082618';   // bump on every publish; an old cached copy sees the new number and reloads itself
+const VERSION = '20261202-003822';   // bump on every publish; an old cached copy sees the new number and reloads itself
 const fresh = () => {   // show the signing screen, then load a fresh copy (never the cached one)
   try { sessionStorage.setItem('jv_reload', '1'); } catch (e) {}
   const R = document.getElementById('reload'); R.classList.remove('out'); R.hidden = false;
@@ -616,6 +618,9 @@ drawCal(); paint();
 if (live && !KEY) locked();
 else call().then(r => r.ok ? render(r) : r.error === 'bad link' ? locked() : ($('list').innerHTML = '<li class="empty-list">Could not load the schedule. Text John.</li>'))
       .catch(() => $('list').innerHTML = '<li class="empty-list">Could not load the schedule. Check your connection.</li>');
+</script>
+<script>
+document.getElementById('j316-btn').addEventListener('click',function(){var t=document.getElementById('j316-text'),o=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',o?'true':'false');t.hidden=!o;});
 </script>
 </body>
 </html>
