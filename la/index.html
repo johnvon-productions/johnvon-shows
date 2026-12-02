@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="copyright" content="JohnVon Productions LLC">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#090506">
@@ -14,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..700&display=swap" rel="stylesheet">
 <style>
+/*! © 2026 JohnVon Productions LLC. All rights reserved. */
 :root{--rc-cream:#F4ECD8;--rc-navy:#1F2B47;--rc-green:#2E6B3F;--rc-orange:#E2762F;--bg:#090506;--velvet:#5B0B1B;--neon:#FF3347;--gold:#CDA85A;--bone:#EFE6DA;--smoke:#A8978D;--line:#2E181C;--field:#140A0D}
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
@@ -256,10 +258,12 @@ html,body{overscroll-behavior-y:contain}
   </div></div>
   <footer>Gold dots on the calendar are dates I'm already booked.</footer>
   <div class="j316"><button type="button" id="j316-btn" aria-expanded="false" aria-controls="j316-text">John 3:16</button><p id="j316-text" hidden>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
+  <p class="jv-copy" style="margin:10px 0 0;text-align:center;font:500 11px 'DM Mono',ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:#FF3347;text-shadow:0 0 12px rgba(255,51,71,.55)">© 2026 JohnVon</p>
 </main>
 <script>
+/*! © 2026 JohnVon Productions LLC. All rights reserved. */
 const CFG = {"booker": "LA, Jeff and Rusty", "eventName": "Run Club For MFs That Don't Run", "cities": ["St. Pete", "Tampa"], "every": [[3, "Every Wednesday", "19:00"], [6, "Every Saturday", "09:30"]], "defaultStart": "19:00", "headline": "Run Club", "mapsKey": "AIzaSyAJctUkAJCvC9fkdmvcJZA-vRRsoCzuCVc", "bias": [27.85, -82.6], "kitRef": "la", "team": ["LA", "Jeff", "Rusty"], "knownVenues": ["Topgolf St. Pete, 220 Carillon Pkwy, St. Petersburg, FL 33716", "The Patio Tampa, 421 S MacDill Ave, Tampa, FL 33609", "Benchmark International Arena, 401 Channelside Dr, Tampa, FL 33602", "DICK'S House of Sport (International Plaza), 2223 N Westshore Blvd, Tampa, FL 33607", "Oxford Exchange, 420 W Kennedy Blvd, Tampa, FL 33606", "SouthBar Tampa, 3703 Henderson Blvd, Tampa, FL 33609", "1920 Ybor, 1920 E 7th Ave, Tampa, FL 33605", "Yard House, 450 Channelside Dr, Tampa, FL 33602"]};   // this client's settings (filled in by booking/build.py)
-const VERSION = '20261202-003822';   // bump on every publish; an old cached copy sees the new number and reloads itself
+const VERSION = '20261202-023811';   // bump on every publish; an old cached copy sees the new number and reloads itself
 const fresh = () => {   // show the signing screen, then load a fresh copy (never the cached one)
   try { sessionStorage.setItem('jv_reload', '1'); } catch (e) {}
   const R = document.getElementById('reload'); R.classList.remove('out'); R.hidden = false;
