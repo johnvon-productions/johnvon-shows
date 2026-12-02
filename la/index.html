@@ -2,629 +2,91 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="copyright" content="JohnVon Productions LLC">
+<script>if(/(^|[#&])k=/.test(location.hash))location.replace("book/"+location.hash);</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#090506">
-<title>Run Club for MFs That Don't Run x JohnVon</title>
-<link rel="icon" href="../icon-32.png">
+<meta name="theme-color" content="#1F2B47">
+<title>Run Club For MFs That Don't Run x DJ JohnVon</title>
+<meta name="description" content="A run club for people who don&#x27;t run. Wednesdays 7 PM in Tampa, Saturdays 9:30 AM in St. Pete. Some nights DJ JohnVon is on the decks. Pull up.">
+<link rel="canonical" href="https://shows.itsjohnvon.com/la/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JohnVon">
+<meta property="og:title" content="Run Club For MFs That Don't Run x DJ JohnVon">
+<meta property="og:description" content="A run club for people who don&#x27;t run. Wednesdays 7 PM in Tampa, Saturdays 9:30 AM in St. Pete. Some nights DJ JohnVon is on the decks. Pull up.">
+<meta property="og:url" content="https://shows.itsjohnvon.com/la/">
+<meta property="og:image" content="https://shows.itsjohnvon.com/la/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Run Club For MFs That Don't Run: run + DJ JohnVon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Run Club For MFs That Don't Run x DJ JohnVon">
+<meta name="twitter:description" content="A run club for people who don&#x27;t run. Wednesdays 7 PM in Tampa, Saturdays 9:30 AM in St. Pete. Some nights DJ JohnVon is on the decks. Pull up.">
+<meta name="twitter:image" content="https://shows.itsjohnvon.com/la/og.jpg">
+<link rel="icon" href="/icon-32.png">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="apple-mobile-web-app-title" content="Run Club x JV">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400..700&display=swap" rel="stylesheet">
-<style>
-/*! © 2026 JohnVon Productions LLC. All rights reserved. */
-:root{--rc-cream:#F4ECD8;--rc-navy:#1F2B47;--rc-green:#2E6B3F;--rc-orange:#E2762F;--bg:#090506;--velvet:#5B0B1B;--neon:#FF3347;--gold:#CDA85A;--bone:#EFE6DA;--smoke:#A8978D;--line:#2E181C;--field:#140A0D}
-*{box-sizing:border-box;margin:0}
-[hidden]{display:none!important}
-html,body{overflow-x:hidden;max-width:100%}
-button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-html{background:var(--bg)}
-body{background:radial-gradient(120% 60% at 50% -10%,#2a0710 0%,var(--bg) 60%);color:var(--bone);font-family:"Archivo",system-ui,sans-serif;
-  min-height:100vh;padding:calc(env(safe-area-inset-top,0px) + 44px) 16px 64px;-webkit-font-smoothing:antialiased}
-main{max-width:460px;margin:0 auto}
-/* collab poster header: their name in varsity type, John's signature written across it */
-.hero{position:relative;text-align:center;padding:0 0 6px}
-.hero > h1:first-child{margin-top:22px}
-.hero .badge{display:block;width:min(74vw,300px);height:auto;margin:0 auto -14px;position:relative;z-index:1;filter:drop-shadow(0 10px 24px rgba(0,0,0,.7))}
-h1{position:relative;z-index:2;font-family:"Archivo",sans-serif;font-weight:900;font-stretch:88%;color:#fff;text-transform:uppercase;
-  font-size:clamp(50px,15.5vw,80px);line-height:.86;letter-spacing:-.02em;white-space:nowrap;text-shadow:0 4px 0 rgba(0,0,0,.55)}
-h1 .mf{display:block;font-weight:800;font-stretch:80%;font-size:.36em;letter-spacing:.005em;line-height:1.05;margin-top:4px}
-.hero .with{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:6px}
-.hero .times{font:300 34px/1 "Archivo",sans-serif;color:var(--gold)}
-.hero .sig{width:min(34vw,140px);height:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.75))}
-.for{font-family:"Bodoni Moda",serif;font-style:italic;font-size:22px;color:var(--gold);margin:14px 0 4px;text-align:center}
-.lede{color:var(--smoke);font-size:15px;line-height:1.5;max-width:36ch;margin:0 auto;text-align:center}
-
-/* the bib: the one loud thing */
-.bib{position:relative;margin:28px 0 30px;background:var(--bone);color:var(--velvet);border-radius:6px;padding:22px 22px 18px;
-  transform:rotate(-1.6deg);box-shadow:0 18px 40px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.2) inset;overflow:hidden}
-.bib::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 3px,rgba(91,11,27,.035) 3px 4px);pointer-events:none}
-.pin{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--bg);box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}
-.pin.a{top:12px;left:12px}.pin.b{top:12px;right:12px}.pin.c{bottom:12px;left:12px}.pin.d{bottom:12px;right:12px}
-.bib-top{display:flex;justify-content:space-between;color:var(--rc-navy);font-weight:800;font-stretch:110%;font-size:12px;letter-spacing:.06em;padding:0 10px}
-.bib-num{font-weight:900;font-stretch:62%;font-size:clamp(96px,30vw,132px);line-height:.82;text-align:center;margin:12px 0 6px;letter-spacing:-.02em;
-  font-variant-numeric:tabular-nums;color:var(--velvet)}
-.bib-num.empty{color:rgba(91,11,27,.18)}
-.bib-strip{background:var(--rc-green);color:var(--bone);margin:0 -22px;padding:9px 22px;display:flex;justify-content:space-between;gap:12px;
-  font-weight:700;font-size:15px}
-.bib-strip b{font-weight:900;font-stretch:80%;font-size:17px;white-space:nowrap}
-.bib-where{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.bib-foot{font-size:12px;font-weight:600;text-align:center;margin-top:10px;color:rgba(91,11,27,.7)}
-.stamp{position:absolute;right:18px;top:46px;border:3px solid var(--gold);color:var(--gold);font-weight:900;font-stretch:80%;font-size:26px;
-  padding:4px 10px;border-radius:4px;transform:rotate(-14deg) scale(2.2);opacity:0;background:rgba(239,230,218,.6)}
-.bib.locked .stamp{animation:stamp .38s cubic-bezier(.2,1.4,.4,1) forwards}
-@keyframes stamp{to{opacity:1;transform:rotate(-14deg) scale(1)}}
-
-/* form */
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
-.chip{appearance:none;border:1px solid var(--line);background:var(--field);color:var(--bone);font:600 14px "Archivo",sans-serif;
-  padding:10px 14px;border-radius:999px;cursor:pointer;min-height:44px}
-.chip:hover{border-color:var(--gold)}
-.chip[aria-pressed="true"]{background:var(--gold);color:#14050A;border-color:var(--gold)}
-label{display:block;font-weight:700;font-size:14px;margin:0 0 6px;color:var(--bone)}
-.hint{font-weight:400;color:var(--smoke)}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-.row .f{min-width:0}
-.f{margin-bottom:16px}
-input,textarea{width:100%;min-width:0;max-width:100%;display:block;-webkit-appearance:none;appearance:none;background:var(--field);color:var(--bone);border:1px solid var(--line);border-radius:10px;padding:13px 14px;
-  font:500 16px "Archivo",sans-serif;color-scheme:dark;min-height:48px}
-textarea{min-height:76px;resize:vertical}
-input[type=time]{text-align:left}
-input[type=time]::-webkit-date-and-time-value{text-align:left}
-input:focus,textarea:focus,.chip:focus-visible,button:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
-.venues{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.venues .chip{font-size:13px;padding:8px 12px;min-height:36px}
-.past{position:relative;display:flex;align-items:center;justify-content:space-between;margin-top:8px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--field);color:var(--bone);font:700 15px "Archivo",sans-serif}
-.past::after{content:"▾";color:var(--gold);font-size:16px}
-.past select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:pointer}
-.go{width:100%;margin-top:8px;border:0;border-radius:12px;background:var(--neon);color:#fff;font:900 22px "Archivo",sans-serif;font-stretch:80%;
-  letter-spacing:.02em;padding:18px;cursor:pointer;box-shadow:0 0 28px rgba(255,51,71,.45);text-transform:uppercase}
-.go:disabled{opacity:.6;cursor:wait}
-.msg{min-height:22px;margin-top:12px;font-weight:600;font-size:15px;text-align:center}
-.msg.err{color:var(--neon)}.msg.ok{color:var(--gold)}
-
-/* bookings */
-h2{font-weight:900;font-stretch:80%;font-size:26px;margin:44px 0 12px;text-transform:uppercase}
-.list{list-style:none;padding:0;border-top:1px solid var(--line)}
-.list li{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.d{font-weight:900;font-stretch:62%;font-size:34px;line-height:.9;color:var(--gold);text-align:center}
-.d small{display:block;font-size:12px;font-stretch:100%;font-weight:700;color:var(--smoke);margin-top:3px}
-.w{font-weight:700;font-size:15px;line-height:1.3;min-width:0}
-.w span{display:block;font-weight:500;color:var(--smoke);font-size:13px}
-.x{appearance:none;background:none;border:1px solid var(--line);color:var(--smoke);border-radius:8px;padding:8px 10px;font:600 13px "Archivo",sans-serif;cursor:pointer;min-height:40px}
-.x:hover{color:var(--neon);border-color:var(--neon)}
-.cx .w,.cx .d{opacity:.4;text-decoration:line-through}
-.w .st{display:inline-block;margin-top:6px;font:800 11px/1.3 "Archivo",sans-serif;letter-spacing:.03em;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.w .st-wait{color:var(--bone);border:1px dashed var(--smoke)}
-.w .st-ok{color:#14050A;background:var(--gold)}
-.w .st-no{color:#fff;background:var(--neon)}
-.dx .w,.dx .d{opacity:.55}
-.empty-list{color:var(--smoke);padding:16px 0;font-size:15px}
-footer{margin-top:48px;color:var(--smoke);font-size:13px;text-align:center}
-.j316{margin-top:16px;text-align:center}.j316 button{min-height:44px;padding:0 16px;background:none;border:0;color:var(--smoke);font:inherit;font-size:13px;cursor:pointer}.j316 p{margin:0 auto 8px;max-width:36ch;color:var(--smoke);font-size:13px;line-height:1.5}
-/* tap-to-pick calendar */
-.cal{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:12px}
-.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-weight:800;font-size:16px}
-.cal-head button{appearance:none;background:none;border:1px solid var(--line);color:var(--bone);border-radius:8px;width:44px;height:38px;cursor:pointer;font-size:18px}
-.cal-head button:disabled{opacity:.3;cursor:default}
-.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
-.cal-grid .dw{font-size:11px;color:var(--smoke);font-weight:700;padding:4px 0}
-.cal-grid button{appearance:none;border:0;background:none;color:var(--bone);font:600 15px "Archivo",sans-serif;height:40px;border-radius:9px;cursor:pointer;position:relative}
-.cal-grid button:disabled{color:#4d3b40;cursor:default}
-.cal-grid button.on{background:var(--neon);color:#fff;box-shadow:0 0 14px rgba(255,51,71,.45)}
-.cal-grid button.booked::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--gold)}
-.cal-foot{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
-.cal-foot .chip{font-size:13px;padding:7px 12px;min-height:36px}
-.cal-sum{font-size:13px;color:var(--smoke);margin-left:auto}
-.tip{display:flex;gap:12px;align-items:center;background:#1d1013;border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;margin:18px 0 0;font-size:14px;line-height:1.4}
-.tip button{appearance:none;flex:none;background:var(--gold);color:#14050A;border:0;border-radius:8px;padding:8px 12px;font:800 13px "Archivo",sans-serif;cursor:pointer}
-.editing{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#1d1013;border:1px solid var(--gold);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:14px;font-weight:600}
-.editing button{appearance:none;background:none;border:1px solid var(--line);color:var(--bone);border-radius:8px;padding:8px 10px;font:600 13px "Archivo",sans-serif;cursor:pointer}
-.acts{display:flex;gap:6px}
-/* pull down to refresh */
-html,body{overscroll-behavior-y:contain}
-#ptr{position:fixed;z-index:60;left:50%;top:calc(6px + env(safe-area-inset-top,0px));transform:translate(-50%,-90px);opacity:0;pointer-events:none}
-#ptr img{display:block;width:58px;height:58px;border-radius:50%;filter:drop-shadow(0 4px 10px rgba(0,0,0,.8))}
-#ptr.spin img{animation:ptr-spin .7s linear infinite}
-@keyframes ptr-spin{to{transform:rotate(360deg)}}
-/* reload screen: the signature writes itself, left to right, while the fresh page loads */
-#reload{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#000;transition:opacity .4s ease}
-/* loading screen: John's little guy running in place (pure CSS loop, no video) */
-#reload .run{position:relative;width:min(70vw,300px);aspect-ratio:640/606}
-#reload .run img{position:absolute;inset:0;width:100%;height:100%}
-#reload .lines{position:absolute;left:-30%;right:-30%;top:30%;height:40%;pointer-events:none}
-#reload .lines i{position:absolute;right:0;height:3px;border-radius:3px;background:rgba(255,255,255,.55);animation:jv-line .5s linear infinite}
-#reload .lines i:nth-child(1){top:10%;width:22%;animation-delay:0s}
-#reload .lines i:nth-child(2){top:45%;width:30%;animation-delay:-.17s}
-#reload .lines i:nth-child(3){top:80%;width:18%;animation-delay:-.33s}
-@keyframes jv-line{from{transform:translateX(0);opacity:0}15%{opacity:1}to{transform:translateX(-260%);opacity:0}}
-@media (prefers-reduced-motion:reduce){#reload .lines i{animation:none}#reload .lines{display:none}}
-#reload.out{opacity:0;pointer-events:none}
-
-/* address search (Google Places) */
-.where-wrap{position:relative}
-.sugg{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;list-style:none;margin:0;padding:6px;background:#1a0e11;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.6)}
-.sugg li{padding:10px 12px;border-radius:8px;cursor:pointer;line-height:1.25}
-.sugg li b{display:block;font-weight:700;font-size:15px;color:var(--bone)}
-.sugg li span{display:block;font-size:13px;color:var(--smoke);margin-top:2px}
-.sugg li[aria-selected="true"],.sugg li:hover{background:#2a1418}
-.sugg .by{padding:4px 12px 2px;font-size:11px;color:var(--smoke);cursor:default;background:none!important;text-align:right}
-/* first-open welcome: add to home screen */
-#welcome{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.72);padding:16px}
-#welcome .sheet{width:100%;max-width:460px;background:#160b0e;border:1px solid var(--line);border-radius:20px;padding:22px 20px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.6)}
-#welcome h3{font:900 24px/1.1 "Archivo",sans-serif;font-stretch:85%;margin:0 0 6px;color:#fff}
-#welcome p{color:var(--smoke);font-size:15px;line-height:1.45;margin:0 0 14px}
-#welcome ol{margin:0 0 18px;padding:0;list-style:none;counter-reset:s}
-#welcome li{counter-increment:s;display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;color:var(--bone)}
-#welcome li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--neon);color:#fff;display:grid;place-items:center;font:800 14px "Archivo",sans-serif}
-#welcome li svg{flex:none;width:22px;height:22px;vertical-align:middle}
-#welcome .ico{display:inline-flex;align-items:center;gap:6px}
-#welcome button{width:100%;border:0;border-radius:12px;padding:15px;font:800 17px "Archivo",sans-serif;cursor:pointer}
-#welcome .ok{background:var(--neon);color:#fff}
-#welcome .later{background:none;color:var(--smoke);margin-top:6px}
-/* refer a venue: send John's booking kit */
-.refer{margin:28px 0 30px;border:1px dashed var(--gold);border-radius:16px;padding:18px;text-align:center}
-.refer h3{font:900 24px/1.05 "Archivo",sans-serif;font-stretch:82%;text-transform:uppercase;color:#fff;margin:0 0 6px}
-.refer p{color:var(--smoke);font-size:15px;line-height:1.45;margin:0 0 14px}
-.go2{width:100%;border:0;border-radius:12px;background:var(--gold);color:#14050A;font:900 18px "Archivo",sans-serif;padding:15px;cursor:pointer}
-#sendSheet{position:fixed;inset:0;z-index:95;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.72);padding:16px}
-#sendSheet .sheet{width:100%;max-width:460px;background:#160b0e;border:1px solid var(--line);border-radius:20px;padding:22px 20px calc(18px + env(safe-area-inset-bottom,0px))}
-#sendSheet h3{font:900 22px/1.1 "Archivo",sans-serif;color:#fff;margin:0 0 12px}
-#sendSheet .preview{background:#0d0607;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;line-height:1.45;color:var(--bone);margin:4px 0 14px;white-space:pre-wrap}
-#sendSheet .row2{display:flex;gap:8px}
-.me-chips{display:flex;gap:8px;flex-wrap:wrap}
-.me-chips button{flex:1;border:1px solid var(--line);background:none;color:var(--bone);border-radius:999px;padding:10px 12px;font:700 15px "Archivo",sans-serif;cursor:pointer}
-.me-chips button.on{background:var(--gold);border-color:var(--gold);color:#14050A}
-#sendSheet .row2 button{flex:1}
-#sendSheet .cancel{background:none;border:1px solid var(--line);color:var(--smoke);border-radius:12px;padding:14px;font:700 16px "Archivo",sans-serif;cursor:pointer}
-@media (max-width:480px){.row{grid-template-columns:1fr;gap:0}}
-@media (prefers-reduced-motion:reduce){.bib.locked .stamp{animation:none;opacity:1;transform:rotate(-14deg)}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>/*! © 2026 JohnVon Productions LLC. All rights reserved. */:root{--cream:#F4ECD8;--navy:#1F2B47;--green:#2E6B3F;--orange:#E2762F;--ink:#121A2C;--muted:#AEB6C9;--line:rgba(244,236,216,.14);--neon:#FF3347}*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html,body{overflow-x:hidden;max-width:100%}html{background:var(--navy)}body{background:radial-gradient(120% 50% at 50% -8%,#2B3C63 0%,var(--navy) 62%);color:var(--cream);font-family:"Archivo",system-ui,sans-serif;min-height:100vh;padding:calc(env(safe-area-inset-top,0px) + 22px) 16px calc(env(safe-area-inset-bottom,0px) + 40px);-webkit-font-smoothing:antialiased}button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:3px}main{max-width:460px;margin:0 auto}.eyebrow{display:flex;justify-content:center;gap:8px;font:800 12px/1 "Archivo",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.eyebrow i{width:5px;height:5px;border-radius:50%;background:var(--orange);align-self:center}.hero{text-align:center;margin-top:14px}.badge{display:block;width:min(52vw,210px);height:auto;margin:0 auto -18px;position:relative;z-index:1;filter:drop-shadow(0 12px 26px rgba(0,0,0,.45))}h1{position:relative;z-index:2;font-weight:900;font-stretch:84%;text-transform:uppercase;font-size:clamp(56px,18vw,86px);line-height:.84;letter-spacing:-.02em;color:#fff;text-shadow:0 4px 0 rgba(0,0,0,.35)}h1 span{display:block;font-weight:800;font-stretch:78%;font-size:.37em;line-height:1.08;margin-top:6px;color:var(--cream)}.with{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:4px}.with b{font:300 30px/1 "Archivo",sans-serif;color:var(--orange)}.with img{width:min(30vw,118px);height:auto;filter:drop-shadow(0 3px 10px rgba(0,0,0,.6))}.lede{font-size:18px;line-height:1.45;text-align:center;margin:14px auto 0;max-width:30ch;font-weight:600}.lede small{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-top:6px}.crew{display:block;text-align:center;margin:12px auto 0;color:var(--muted);font-size:13px;text-decoration:underline;padding:8px}.bib{position:relative;margin:26px 0 8px;background:var(--cream);color:var(--ink);border-radius:8px;padding:18px 18px 0;transform:rotate(-1.2deg);box-shadow:0 18px 40px rgba(0,0,0,.4);overflow:hidden}.pin{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--navy);box-shadow:inset 0 1px 2px rgba(0,0,0,.5)}.pin.a{top:10px;left:10px}.pin.b{top:10px;right:10px}.bib-top{display:flex;justify-content:space-between;gap:10px;font:900 12px/1.2 "Archivo",sans-serif;font-stretch:110%;letter-spacing:.08em;padding:0 12px;color:var(--navy)}.bib-top .dj{color:var(--orange)}.bib-day{text-align:center;margin:10px 0 2px;font-weight:900;font-stretch:62%;line-height:.82;font-size:clamp(84px,27vw,118px);letter-spacing:-.02em;color:var(--navy);text-transform:uppercase}.bib-date{text-align:center;font-weight:800;font-size:20px;font-stretch:90%;text-transform:uppercase;letter-spacing:.04em;color:var(--navy)}.bib-spot{text-align:center;font-size:14px;font-weight:600;color:#45506B;margin:8px 0 12px;line-height:1.35;padding:0 8px}.bib-spot a{color:var(--green);font-weight:800}.bib-strip{background:var(--green);color:var(--cream);margin:0 -18px;padding:11px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:800;font-size:16px}.bib-strip b{font-weight:900;font-stretch:80%;font-size:20px;white-space:nowrap}.going{text-align:center;font-weight:700;font-size:15px;margin:16px 0 10px;color:var(--cream)}.going b{color:var(--orange);font-size:20px}.name{display:block;width:100%;background:rgba(0,0,0,.22);border:1px solid var(--line);color:var(--cream);border-radius:12px;padding:13px 14px;font:600 16px "Archivo",sans-serif;min-height:50px;-webkit-appearance:none;appearance:none;margin-bottom:10px}.name::placeholder{color:#8C95AA}.big{display:block;width:100%;border:0;border-radius:16px;cursor:pointer;font:900 26px/1 "Archivo",sans-serif;font-stretch:82%;text-transform:uppercase;letter-spacing:.01em;padding:22px 16px;min-height:72px;text-align:center;text-decoration:none}.coming{background:var(--orange);color:#fff;box-shadow:0 10px 30px rgba(226,118,47,.45)}.coming.in{background:var(--green);box-shadow:none}.coming:disabled{opacity:.7}.msg{min-height:20px;text-align:center;font-size:14px;font-weight:600;margin-top:10px;color:var(--muted)}.msg.err{color:#FF8A7A}.more{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}.more li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.more .d{flex:none;width:54px;text-align:center;font-weight:900;font-stretch:62%;font-size:30px;line-height:.9;color:var(--orange);text-transform:uppercase}.more .d small{display:block;font-size:11px;font-stretch:100%;font-weight:700;color:var(--muted);margin-top:3px}.more .w{flex:1;min-width:0;font-weight:700;font-size:15px;line-height:1.3}.more .w span{display:block;color:var(--muted);font-weight:500;font-size:13px}.more button{flex:none;border:1px solid var(--line);background:none;color:var(--cream);border-radius:999px;padding:10px 14px;min-height:44px;font:800 14px "Archivo",sans-serif;cursor:pointer}.more button.in{background:var(--green);border-color:var(--green)}h2{font-weight:900;font-stretch:80%;font-size:30px;line-height:1;text-transform:uppercase;margin:40px 0 8px;color:#fff}.sub{color:var(--muted);font-size:15px;line-height:1.45;margin-bottom:16px}.send{background:#fff;color:var(--navy);font-size:30px;padding:26px 16px;min-height:84px;box-shadow:0 10px 34px rgba(0,0,0,.35)}.send svg{width:26px;height:26px;vertical-align:-4px;margin-right:8px}.alts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}.alts button,.alts a{display:flex;align-items:center;justify-content:center;min-height:50px;border:1px solid var(--line);background:rgba(0,0,0,.18);color:var(--cream);border-radius:12px;font:800 14px "Archivo",sans-serif;cursor:pointer;text-decoration:none;padding:6px}.stat{display:flex;align-items:center;gap:14px;margin-top:16px;background:rgba(0,0,0,.2);border:1px dashed rgba(226,118,47,.6);border-radius:14px;padding:14px 16px}.stat b{font-weight:900;font-stretch:62%;font-size:52px;line-height:.85;color:var(--orange);min-width:36px;text-align:center}.stat p{font-size:15px;line-height:1.35;font-weight:600}.stat p span{display:block;color:var(--muted);font-weight:500;font-size:13px;margin-top:2px}.board{list-style:none;padding:0;margin:0;counter-reset:b}.board li{counter-increment:b;display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:700;font-size:16px}.board li::before{content:counter(b);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(244,236,216,.1);font:900 14px "Archivo",sans-serif}.board li:nth-child(1)::before{background:var(--orange);color:#fff}.board li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.board li em{font-style:normal;color:var(--muted);font-size:14px;font-weight:600}.board li.me span::after{content:" (you)";color:var(--orange)}.board .empty{display:block;color:var(--muted);font-weight:500;font-size:15px}.board .empty::before{display:none}.ig{margin-top:36px;background:none;border:2px solid var(--cream);color:var(--cream);font-size:20px;padding:18px 12px;min-height:60px}.sheet-bg{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center;background:rgba(10,14,26,.78);padding:12px}.sheet{width:100%;max-width:460px;background:var(--navy);border:1px solid var(--line);border-radius:22px;padding:24px 18px calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.5);animation:up .28s cubic-bezier(.2,1,.4,1)}@keyframes up{from{transform:translateY(40px);opacity:0}}.sheet h3{font:900 34px/1 "Archivo",sans-serif;font-stretch:80%;text-transform:uppercase;color:#fff;margin-bottom:8px}.sheet p{color:var(--muted);font-size:16px;line-height:1.45;margin-bottom:16px}.sheet ol{padding-left:22px;margin:0 0 16px;color:var(--cream);font-size:16px;line-height:1.6;font-weight:600}.sheet .later{display:block;width:100%;background:none;border:0;color:var(--muted);font:700 16px "Archivo",sans-serif;padding:14px;margin-top:6px;cursor:pointer;min-height:48px}.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;background:#fff;color:var(--navy);font:800 15px "Archivo",sans-serif;padding:12px 18px;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.4);white-space:nowrap}footer{margin-top:44px;text-align:center}.j316 button{min-height:44px;padding:0 16px;background:none;border:0;color:var(--muted);font:600 13px "Archivo",sans-serif;letter-spacing:.06em;cursor:pointer}.j316 p{margin:0 auto 8px;max-width:36ch;color:var(--muted);font-size:13px;line-height:1.5}.jv-copy{margin:10px 0 0;font:600 11px "Archivo",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--neon);text-shadow:0 0 12px rgba(255,51,71,.5)}@media(prefers-reduced-motion:reduce){.sheet{animation:none}}</style>
 </head>
 <body>
-<div id="welcome" role="dialog" aria-modal="true" aria-labelledby="wTitle" hidden><div class="sheet">
-  <h3 id="wTitle">Hey LA, Jeff and Rusty! Save this as an app</h3>
-  <p id="wLede">One time only. After this it's an icon on your home screen that opens straight to your page, already unlocked.</p>
-  <ol id="wSteps"></ol>
-  <button type="button" class="ok" id="wDone">Done, it's on my home screen</button>
-  <button type="button" class="later" id="wLater">Remind me next time</button>
-</div></div>
-<div id="ptr" aria-hidden="true"><img src="badge-180.webp" alt=""></div>
-<div id="reload" role="status" aria-label="Refreshing" hidden><div class="run"><div class="lines" aria-hidden="true"><i></i><i></i><i></i></div><img src="runner.jpg" alt=""></div></div>
-<script>try { if (sessionStorage.getItem('jv_reload')) { document.getElementById('reload').hidden = false; } } catch (e) {}</script>
 <main>
-  <header class="hero">
-    <h1>Run Club<span class="mf">For MFs That Don't Run</span></h1>
-    <div class="with"><span class="times" aria-hidden="true">&times;</span><img class="sig" src="johnvon-logo-red.png" alt="JohnVon"></div>
-  </header>
-  <p class="for">for LA, Jeff and Rusty</p>
-  <p class="lede">Put me on the schedule. It goes straight onto my calendar, and you'll see it here when I confirm.</p>
-  <div class="tip" id="tip" hidden><span>Keep this as an app: tap <b>Share</b>, then <b>Add to Home Screen</b>.</span><button type="button" id="tipOk">Got it</button></div>
-
-  <div class="bib" id="bib" hidden>
-    <i class="pin a"></i><i class="pin b"></i><i class="pin c"></i><i class="pin d"></i>
-    <div class="bib-top"><span>RUN CLUB FOR MFs</span><span>DJ JOHNVON</span></div>
-    <div class="bib-num empty" id="bNum">0000</div>
-    <div class="bib-strip"><span class="bib-where" id="bWhere">Pick a date and a spot</span><b id="bTime">7:00 PM</b></div>
-    <p class="bib-foot" id="bDay">Run Club For MFs That Don't Run</p>
-    <div class="stamp">BOOKED</div>
-  </div>
-
-  <section class="refer" id="referBox" hidden>
-    <h3>Know a spot that needs a DJ?</h3>
-    <p>Send them John's booking kit. They see his mixes, photos and the places he's played, and they get a referral rate for the first month because it came from you.</p>
-    <button type="button" class="go2" id="referBtn">Send John's kit to a venue</button>
-  </section>
-
-  <form id="f" novalidate>
-    <div class="editing" id="editing" hidden><span id="editTxt"></span><button type="button" id="editStop">Never mind</button></div>
-    <div class="f" id="meWrap" hidden><label>Who's booking?</label><div class="me-chips" id="meChips"></div></div>
-    <div class="quick" role="group" aria-label="Quick picks">
-      <button type="button" class="chip" data-dow="3" data-city="Tampa" data-time="19:00">Next Wednesday in Tampa</button>
-      <button type="button" class="chip" data-dow="6" data-city="St. Pete" data-time="09:30">Next Saturday in St. Pete</button>
-    </div>
-    <div class="f"><label id="calLbl">Dates <span class="hint" id="calHint">(tap as many as you want)</span></label>
-      <div class="cal" id="cal" role="group" aria-labelledby="calLbl"></div></div>
-    <div class="row">
-      <div class="f"><label for="start">Start</label><input type="time" id="start" value="19:00" required></div>
-      <div class="f"><label for="end">Done by <span class="hint">(optional)</span></label><input type="time" id="end"></div>
-    </div>
-    <div class="f">
-      <label for="where">Where</label>
-      <div class="where-wrap"><input id="where" autocomplete="off" placeholder="Start typing the venue or address" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg"><ul class="sugg" id="sugg" role="listbox" hidden></ul></div>
-      <div class="venues" id="venues"></div>
-      <label class="past" id="pastWrap" hidden><span id="pastLbl">All previous venues</span><select id="past"></select></label>
-    </div>
-    <div class="f"><label for="note">Anything I should know? <span class="hint">(optional)</span></label>
-      <textarea id="note" placeholder="Theme, parking, set length..."></textarea></div>
-    <button class="go" id="go" type="submit">Lock it in</button>
-    <p class="msg" id="msg" role="status"></p>
-  </form>
-
-  <h2>On the schedule</h2>
-  <ul class="list" id="list"><li class="empty-list">Loading...</li></ul>
-
-  <div id="sendSheet" role="dialog" aria-modal="true" aria-labelledby="sTitle" hidden><div class="sheet">
-    <h3 id="sTitle">Send John's kit</h3>
-    <div class="f" id="kFromWrap" hidden><label>Who's sending it?</label><div class="me-chips" id="kFrom"></div></div>
-    <div class="f"><label for="kVenue">Venue name</label><input id="kVenue" autocomplete="off" placeholder="e.g. Topgolf St. Pete"></div>
-    <div class="f"><label for="kTo">Who you're sending it to <span class="hint">(first name, optional)</span></label><input id="kTo" autocomplete="off" placeholder="e.g. Mike"></div>
-    <div class="preview" id="kPreview"></div>
-    <div class="row2"><button type="button" class="cancel" id="kCancel">Cancel</button><button type="button" class="go2" id="kSend">Send</button></div>
-    <p class="msg" id="kMsg"></p>
-  </div></div>
-  <footer>Gold dots on the calendar are dates I'm already booked.</footer>
-  <div class="j316"><button type="button" id="j316-btn" aria-expanded="false" aria-controls="j316-text">John 3:16</button><p id="j316-text" hidden>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
-  <p class="jv-copy" style="margin:10px 0 0;text-align:center;font:500 11px 'DM Mono',ui-monospace,Menlo,monospace;letter-spacing:.18em;text-transform:uppercase;color:#FF3347;text-shadow:0 0 12px rgba(255,51,71,.55)">© 2026 JohnVon</p>
+<p class="eyebrow">Tampa <i></i> St. Pete <i></i> Every week</p>
+<header class="hero">
+<img class="badge" src="badge.webp" width="600" height="600" alt="">
+<h1>Run Club<span>For MFs That Don't Run</span></h1>
+<div class="with"><b aria-hidden="true">&times;</b><img src="johnvon-logo-red.png" width="351" height="400" alt="DJ JohnVon"></div>
+</header>
+<p class="lede">A run club for people who don't run.<small>Walk it, jog it, fake it. Nobody's timing you. Some nights DJ JohnVon is on the decks.</small></p>
+<a class="crew" id="crew" href="book/" hidden>LA, Jeff or Rusty? Your booking page is here</a>
+<section aria-labelledby="nextLbl">
+<div class="bib" id="bib">
+<i class="pin a"></i><i class="pin b"></i>
+<div class="bib-top"><span id="nextLbl">NEXT RUN</span><span class="dj" id="bDj">RUN CLUB</span></div>
+<div class="bib-day" id="bDay">WED</div>
+<div class="bib-date" id="bDate">&nbsp;</div>
+<p class="bib-spot" id="bSpot">Spot drops on IG first.</p>
+<div class="bib-strip"><span id="bCity">Tampa</span><b id="bTime">7:00 PM</b></div>
+</div>
+<p class="going" id="going">Be the first one in.</p>
+<input class="name" id="name" autocomplete="given-name" autocapitalize="words" maxlength="20" placeholder="First name (optional)" aria-label="First name, optional">
+<button type="button" class="big coming" id="coming">I'm coming</button>
+<p class="msg" id="msg" role="status"></p>
+<ul class="more" id="more" aria-label="After that" hidden></ul>
+</section>
+<section aria-labelledby="shareLbl">
+<h2 id="shareLbl">Nobody runs alone</h2>
+<p class="sub">Not even the ones who don't run. Send this to the friend who says they'll "start Monday."</p>
+<button type="button" class="big send" id="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Send this to a friend</button>
+<div class="alts">
+<button type="button" id="copy">Copy link</button>
+<a id="sms" href="sms:">Text it</a>
+<button type="button" id="story">IG story</button>
+</div>
+<div class="stat"><b id="brought">0</b><p id="broughtTxt">You've brought 0 people.<span>Your link counts everyone it brings.</span></p></div>
+</section>
+<section aria-labelledby="boardLbl">
+<h2 id="boardLbl">Who brought the most</h2>
+<p class="sub" id="boardSub">This month. Top 10. Bragging rights only.</p>
+<ol class="board" id="board"><li class="empty">Nobody yet. Be the first name up here.</li></ol>
+</section>
+<a class="big ig" href="https://www.instagram.com/runclub4mfsthatdontrun/" target="_blank" rel="noopener">Follow @runclub4mfsthatdontrun</a>
+<footer>
+<div class="j316"><button type="button" id="j316-btn" aria-expanded="false" aria-controls="j316-text">John 3:16</button><p id="j316-text" hidden>For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.</p></div>
+<p class="jv-copy">© 2026 JohnVon</p>
+</footer>
 </main>
-<script>
-/*! © 2026 JohnVon Productions LLC. All rights reserved. */
-const CFG = {"booker": "LA, Jeff and Rusty", "eventName": "Run Club For MFs That Don't Run", "cities": ["St. Pete", "Tampa"], "every": [[3, "Every Wednesday", "19:00"], [6, "Every Saturday", "09:30"]], "defaultStart": "19:00", "headline": "Run Club", "mapsKey": "AIzaSyAJctUkAJCvC9fkdmvcJZA-vRRsoCzuCVc", "bias": [27.85, -82.6], "kitRef": "la", "team": ["LA", "Jeff", "Rusty"], "knownVenues": ["Topgolf St. Pete, 220 Carillon Pkwy, St. Petersburg, FL 33716", "The Patio Tampa, 421 S MacDill Ave, Tampa, FL 33609", "Benchmark International Arena, 401 Channelside Dr, Tampa, FL 33602", "DICK'S House of Sport (International Plaza), 2223 N Westshore Blvd, Tampa, FL 33607", "Oxford Exchange, 420 W Kennedy Blvd, Tampa, FL 33606", "SouthBar Tampa, 3703 Henderson Blvd, Tampa, FL 33609", "1920 Ybor, 1920 E 7th Ave, Tampa, FL 33605", "Yard House, 450 Channelside Dr, Tampa, FL 33602"]};   // this client's settings (filled in by booking/build.py)
-const VERSION = '20261202-023811';   // bump on every publish; an old cached copy sees the new number and reloads itself
-const fresh = () => {   // show the signing screen, then load a fresh copy (never the cached one)
-  try { sessionStorage.setItem('jv_reload', '1'); } catch (e) {}
-  const R = document.getElementById('reload'); R.classList.remove('out'); R.hidden = false;
-  setTimeout(() => location.replace(location.pathname + '?v=' + Date.now() + location.hash), 900);
-};
-function reloadDone() {   // fade the signing screen out once the schedule is on screen
-  const R = document.getElementById('reload'); if (R.hidden) return;
-  try { sessionStorage.removeItem('jv_reload'); } catch (e) {}
-  setTimeout(() => { R.classList.add('out'); setTimeout(() => { R.hidden = true; R.classList.remove('out'); }, 450); }, 500);
-}
-setTimeout(reloadDone, 9000);   // never leave it up if Google is slow to answer
-(function () {   // pull down at the top to reload a fresh copy (never the cached one)
-  const P = document.getElementById('ptr'), I = P.querySelector('img'), MAX = 120, TRIGGER = 80; let y0 = null, pulled = 0;
-  document.addEventListener('touchstart', e => { y0 = scrollY <= 0 ? e.touches[0].clientY : null; pulled = 0; }, {passive: true});
-  document.addEventListener('touchmove', e => {
-    if (y0 === null) return; if (scrollY > 0) { y0 = null; pulled = 0; P.style.opacity = 0; return; }
-    pulled = Math.min(MAX, Math.max(0, (e.touches[0].clientY - y0) * 0.6));
-    P.style.opacity = pulled > 8 ? Math.min(1, pulled / TRIGGER) : 0;
-    P.style.transform = `translate(-50%, ${pulled - 70}px)`;
-    I.style.transform = `rotate(${pulled * 4}deg)`;   // the badge spins as you pull
-  }, {passive: true});
-  document.addEventListener('touchend', () => {
-    if (y0 === null) return; y0 = null;
-    if (pulled >= TRIGGER) { P.classList.add('spin'); P.style.transform = 'translate(-50%, 14px)'; fresh(); }
-    else { P.style.opacity = 0; P.style.transform = 'translate(-50%,-90px)'; I.style.transform = ''; }
-  });
-})();
-fetch(location.pathname + '?check=' + Date.now(), {cache: 'no-store'}).then(r => r.text())   // auto-update an old cached copy
-  .then(t => { const m = t.match(/const VERSION = '([^']+)'/); if (m && m[1] !== VERSION) fresh(); }).catch(() => {});
-const API = 'https://script.google.com/macros/s/AKfycbxv0d2CoaQJnfbWkXmuHNWUOcRiWbtCDvTizeGInfd4o2BS832bNYwIaJrljqCiLFlZKQ/exec';   // Google Apps Script web app (john@itsjohnvon.com)
-// The booker's key lives only in their link (after the #). It is never in this file or sent to the website.
-const KEY = (() => { const m = location.hash.match(/k=([\w-]+)/); let k = m ? m[1] : '';
-  try { if (k) localStorage.setItem('jv_k', k); else k = localStorage.getItem('jv_k') || ''; } catch (e) {} return k; })();
-if (KEY && !/k=/.test(location.hash)) history.replaceState(null, '', location.pathname + '#k=' + KEY);   // so Add to Home Screen keeps the key
-const $ = id => document.getElementById(id);
-const picked = new Set(); let booked = new Set(); let editing = null;
-// John's other bookings, vacations, anything on his calendars (John 2026-11-24): public 'free' check, busy times only, never details
-const busyAll = new Set(), busyAsked = new Set();
-function freeFetch(dates, tries = 1) {
-  const c = new AbortController(), t = setTimeout(() => c.abort(), 10000);   // Google sometimes stalls a reply
-  return fetch(API, {method: 'POST', body: JSON.stringify({action: 'free', dates}), signal: c.signal}).then(r => r.json())
-    .then(r => { clearTimeout(t); if (!r.ok) throw new Error('no'); return r.days; }, e => { clearTimeout(t); if (tries > 0) return freeFetch(dates, tries - 1); throw e; });
-}
-function loadBusy(y, m) {
-  const key = `${y}-${m}`; if (busyAsked.has(key)) return; busyAsked.add(key);
-  const t0 = new Date(); t0.setHours(0, 0, 0, 0); const ds = [];
-  for (let d = 1; d <= new Date(y, m + 1, 0).getDate(); d++) { const dt = new Date(y, m, d); if (dt >= t0) ds.push(ymd(dt)); }
-  if (!ds.length) return;
-  freeFetch(ds).then(days => { let ch = false; Object.keys(days).forEach(k => { if (!days[k].open && !busyAll.has(k)) { busyAll.add(k); ch = true; } }); if (ch) drawCal(); })
-    .catch(() => busyAsked.delete(key));
-}
-const today = new Date(); today.setHours(0,0,0,0);
-let view = new Date(today.getFullYear(), today.getMonth(), 1);
-const MONTH = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-const DOW = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const ymd = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
-const t12 = s => { if (!s) return ''; let [h,m] = s.split(':').map(Number); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return `${h}:${String(m).padStart(2,'0')} ${ap}`; };
-const live = API.startsWith('https://');
-// Preview copy (not shows.itsjohnvon.com): show a PREVIEW tag and never save or track anything.
-const PREVIEW = location.hostname !== 'shows.itsjohnvon.com';
-if (PREVIEW && window.top === window) {
-  const HOME = location.pathname.startsWith('/preview/') ? '/preview/#home' : '';
-  if (!HOME) { const t = document.createElement('div'); t.textContent = 'PREVIEW, not live';
-    t.style.cssText = 'position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:999;background:#FFD400;color:#000;font:800 12px/1 Archivo,sans-serif;letter-spacing:.08em;padding:9px 14px;border-radius:999px;pointer-events:none';
-    document.body.appendChild(t); }
-  else { const bar = document.createElement('div'), pill = 'background:#FFD400;color:#000;font:800 12px/1 Archivo,sans-serif;letter-spacing:.08em;padding:10px 14px;border-radius:999px;text-decoration:none;white-space:nowrap;border:0;box-shadow:0 2px 12px rgba(0,0,0,.55);cursor:pointer';
-  bar.style.cssText = 'position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:999;display:flex;gap:6px';
-  const r = document.createElement('button'); r.type = 'button'; r.textContent = '↻ Reload'; r.style.cssText = pill;
-  r.onclick = () => { r.textContent = '↻ ...'; const u = new URL(location.href); u.searchParams.set('v', Date.now()); location.replace(u.href); };
-  const h = document.createElement('a'); h.href = HOME; h.textContent = 'PREVIEW · Home'; h.style.cssText = pill;
-  bar.append(r, h); document.body.appendChild(bar); } }
-
-
-function paint() {
-  const ds = [...picked].sort(), w = $('where').value.trim(), st = $('start').value;
-  $('bNum').textContent = ds.length ? ds[0].slice(5).replace('-', '') : '0000';
-  $('bNum').classList.toggle('empty', !ds.length);
-  $('bWhere').textContent = w || 'Pick a date and a spot';
-  $('bTime').textContent = t12(st) || 'TBD';
-  const nice = d => `${MON[parse(d).getMonth()]} ${parse(d).getDate()}`;
-  $('bDay').textContent = !ds.length ? CFG.eventName
-    : ds.length === 1 ? `${DOW[parse(ds[0]).getDay()]}, ${nice(ds[0])}`
-    : `${ds.length} dates: ${ds.slice(0, 4).map(nice).join(', ')}${ds.length > 4 ? ', more' : ''}`;
-  $('bib').classList.remove('locked');
-}
-
-function drawCal() {
-  const C = $('cal'); C.innerHTML = '';
-  const y = view.getFullYear(), m = view.getMonth(); loadBusy(y, m);
-  const head = document.createElement('div'); head.className = 'cal-head';
-  const prev = document.createElement('button'); prev.type = 'button'; prev.textContent = '‹'; prev.setAttribute('aria-label', 'Previous month');
-  prev.disabled = y === today.getFullYear() && m === today.getMonth(); prev.onclick = () => { view = new Date(y, m - 1, 1); drawCal(); };
-  const next = document.createElement('button'); next.type = 'button'; next.textContent = '›'; next.setAttribute('aria-label', 'Next month');
-  next.onclick = () => { view = new Date(y, m + 1, 1); drawCal(); };
-  const t = document.createElement('span'); t.textContent = `${MONTH[m]} ${y}`;
-  head.append(prev, t, next); C.appendChild(head);
-  const g = document.createElement('div'); g.className = 'cal-grid';
-  'SMTWTFS'.split('').forEach(d => { const e = document.createElement('span'); e.className = 'dw'; e.textContent = d; g.appendChild(e); });
-  for (let i = 0; i < new Date(y, m, 1).getDay(); i++) g.appendChild(document.createElement('span'));
-  const days = new Date(y, m + 1, 0).getDate();
-  for (let d = 1; d <= days; d++) {
-    const dt = new Date(y, m, d), k = ymd(dt), b = document.createElement('button'); b.type = 'button'; b.textContent = d;
-    b.disabled = dt < today; b.setAttribute('aria-pressed', picked.has(k));
-    b.setAttribute('aria-label', `${DOW[dt.getDay()]} ${MONTH[m]} ${d}${booked.has(k) || busyAll.has(k) ? ', already booked' : ''}`);
-    if (picked.has(k)) b.classList.add('on'); if (booked.has(k) || busyAll.has(k)) b.classList.add('booked');
-    b.onclick = () => { quickOff(); if (editing) { picked.clear(); picked.add(k); } else picked.has(k) ? picked.delete(k) : picked.add(k); drawCal(); paint(); };
-    g.appendChild(b);
-  }
-  C.appendChild(g);
-  const f = document.createElement('div'); f.className = 'cal-foot';
-  if (!editing) CFG.every.forEach(([dow, label, time]) => {
-    const c = document.createElement('button'); c.type = 'button'; c.className = 'chip'; c.textContent = label;
-    c.onclick = () => { quickOff(); for (let d = 1; d <= days; d++) { const dt = new Date(y, m, d); if (dt >= today && dt.getDay() === dow) picked.add(ymd(dt)); }
-      if (time) $('start').value = time; drawCal(); paint(); };
-    f.appendChild(c);
-  });
-  if (picked.size) { const c = document.createElement('button'); c.type = 'button'; c.className = 'chip'; c.textContent = 'Clear';
-    c.onclick = () => { quickOff(); picked.clear(); drawCal(); paint(); }; f.appendChild(c); }
-  const sum = document.createElement('span'); sum.className = 'cal-sum'; sum.textContent = picked.size ? `${picked.size} picked` : '';
-  f.appendChild(sum); C.appendChild(f);
-}
-['start','where'].forEach(id => $(id).addEventListener('input', paint));
-
-// Quick picks work like a switch: one at a time. Tapping one fills in exactly that day, time and city;
-// tapping it again clears it; picking dates on the calendar by hand turns it off.
-const quickOff = () => document.querySelectorAll('.quick .chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
-document.querySelectorAll('.quick .chip').forEach(b => b.addEventListener('click', () => {
-  const isCity = () => !$('where').value.trim() || CFG.cities.includes($('where').value.trim());
-  if (b.getAttribute('aria-pressed') === 'true') {   // tapped again: undo it
-    quickOff(); picked.clear(); if (isCity()) $('where').value = ''; drawCal(); paint(); return;
-  }
-  const d = new Date(); d.setHours(0,0,0,0);
-  let add = (+b.dataset.dow - d.getDay() + 7) % 7; if (add === 0) add = 7; d.setDate(d.getDate() + add);
-  picked.clear(); picked.add(ymd(d)); view = new Date(d.getFullYear(), d.getMonth(), 1);
-  if (b.dataset.time) $('start').value = b.dataset.time;
-  if (isCity()) $('where').value = b.dataset.city;
-  quickOff(); b.setAttribute('aria-pressed', 'true');
-  drawCal(); paint();
-}));
-
-// Address search: Google Places (New). Key is locked to this website and to Places only (JohnVon Booking project).
-const MAPS_KEY = CFG.mapsKey;
-let placeSession = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2), placeTimer = null, placeSeq = 0;
-function hideSugg() { $('sugg').hidden = true; $('sugg').innerHTML = ''; $('where').setAttribute('aria-expanded', 'false'); }
-async function placeSearch(q) {
-  const seq = ++placeSeq;
-  try {
-    const r = await fetch('https://places.googleapis.com/v1/places:autocomplete', {method: 'POST',
-      headers: {'Content-Type': 'application/json', 'X-Goog-Api-Key': MAPS_KEY},
-      body: JSON.stringify({input: q, sessionToken: placeSession,
-        locationRestriction: {circle: {center: {latitude: CFG.bias[0], longitude: CFG.bias[1]}, radius: 50000}}})});
-    const d = await r.json(); if (seq !== placeSeq) return;
-    const list = (d.suggestions || []).map(x => x.placePrediction).filter(Boolean).slice(0, 5);
-    const U = $('sugg'); U.innerHTML = '';
-    if (!list.length) return hideSugg();
-    list.forEach(p => { const li = document.createElement('li'); li.setAttribute('role', 'option');
-      const b = document.createElement('b'); b.textContent = p.structuredFormat ? p.structuredFormat.mainText.text : p.text.text;
-      const sp = document.createElement('span'); sp.textContent = p.structuredFormat && p.structuredFormat.secondaryText ? p.structuredFormat.secondaryText.text : '';
-      li.append(b, sp); li.addEventListener('mousedown', e => e.preventDefault()); li.onclick = () => placePick(p); U.appendChild(li); });
-    const by = document.createElement('li'); by.className = 'by'; by.textContent = 'Search by Google'; U.appendChild(by);
-    U.hidden = false; $('where').setAttribute('aria-expanded', 'true');
-  } catch (e) { hideSugg(); }
-}
-async function placePick(p) {
-  hideSugg();
-  const name = p.structuredFormat ? p.structuredFormat.mainText.text : p.text.text;
-  $('where').value = p.text.text.replace(/, USA$/, ''); paint();
-  try {
-    const r = await fetch(`https://places.googleapis.com/v1/places/${p.placeId}?sessionToken=${encodeURIComponent(placeSession)}`,
-      {headers: {'X-Goog-Api-Key': MAPS_KEY, 'X-Goog-FieldMask': 'displayName,formattedAddress'}});
-    const d = await r.json();
-    if (d.formattedAddress) {
-      const addr = d.formattedAddress.replace(/, USA$/, '');
-      $('where').value = addr.toLowerCase().startsWith(name.toLowerCase()) ? addr : `${name}, ${addr}`; paint();
-    }
-  } catch (e) {}
-  placeSession = crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2);   // one session per pick (cheapest billing)
-}
-if (MAPS_KEY) {
-  $('where').addEventListener('input', () => { clearTimeout(placeTimer); const q = $('where').value.trim();
-    if (q.length < 3) return hideSugg(); placeTimer = setTimeout(() => placeSearch(q), 280); });
-  $('where').addEventListener('blur', () => setTimeout(hideSugg, 150));
-  $('where').addEventListener('keydown', e => { if (e.key === 'Escape') hideSugg(); });
-}
-
-// Who on the crew is using the page (LA, Jeff, Rusty...). Remembered on this phone; sent with every booking, change, cancel and kit link.
-const TEAM = CFG.team || [];
-let me = ''; try { me = localStorage.getItem('jv_me') || ''; } catch (e) {}
-if (!TEAM.includes(me)) me = TEAM.length === 1 ? TEAM[0] : '';
-function meChips(box) {
-  TEAM.forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.className = n === me ? 'on' : '';
-    b.onclick = () => { me = n; try { localStorage.setItem('jv_me', n); } catch (e) {}
-      document.querySelectorAll('.me-chips button').forEach(x => x.className = x.textContent === n ? 'on' : ''); }; box.appendChild(b); });
-}
-if (TEAM.length > 1 && KEY) { $('meWrap').hidden = false; meChips($('meChips')); }
-
-// Refer a venue: makes a tracked link to John's booking kit and opens the share sheet with a ready-made text.
-if (CFG.kitRef && KEY) {
-  $('referBox').hidden = false;
-  const slug = v => v.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 14) || 'venue';
-  let kid = '';
-  if (TEAM.length > 1) { $('kFromWrap').hidden = false; meChips($('kFrom')); }
-  const kitLink = () => `https://shows.itsjohnvon.com/kit/#v=${encodeURIComponent($('kVenue').value.trim())}${$('kTo').value.trim() ? '&to=' + encodeURIComponent($('kTo').value.trim()) : ''}&r=${CFG.kitRef}${me ? '&by=' + encodeURIComponent(me) : ''}&id=${kid}`;
-  const kitText = () => { const v = $('kVenue').value.trim() || 'your spot', t = $('kTo').value.trim();
-    return `${t ? 'Hey ' + t + ', h' : 'H'}ere's JohnVon's booking kit. You get my referral rate for the first month:`; };
-  const paintK = () => { $('kPreview').textContent = kitText() + '\n' + 'shows.itsjohnvon.com/kit/...'; };
-  ['kVenue', 'kTo'].forEach(id => $(id).addEventListener('input', paintK));
-  $('referBtn').onclick = () => { kid = slug($('kVenue').value || 'venue') + '-' + Math.random().toString(36).slice(2, 7); $('kMsg').textContent = ''; paintK(); $('sendSheet').hidden = false; };
-  $('kCancel').onclick = () => { $('sendSheet').hidden = true; };
-  $('kSend').onclick = async () => {
-    const v = $('kVenue').value.trim(); if (!v) { $('kMsg').textContent = 'Add the venue name.'; $('kMsg').className = 'msg err'; return; }
-    if (TEAM.length > 1 && !me) { $('kMsg').textContent = "Tap your name first."; $('kMsg').className = 'msg err'; return; }
-    kid = (me ? slug(me) + '-' : '') + slug(v).slice(0, 10) + '-' + kid.split('-').pop();
-    const link = kitLink(), text = kitText();
-    try { if (live && !PREVIEW) await fetch(API, {method: 'POST', body: JSON.stringify({k: KEY, action: 'kit_sent', id: kid, venue: v, to: $('kTo').value.trim()})}); } catch (e) {}
-    try {
-      if (navigator.share) await navigator.share({text: text + ' ' + link});
-      else { await navigator.clipboard.writeText(text + ' ' + link); $('kMsg').textContent = 'Copied. Paste it in a text to them.'; $('kMsg').className = 'msg ok'; return; }
-      $('sendSheet').hidden = true; msg(`Sent to ${v}. John will see when they open it.`, 'ok');
-    } catch (e) { if (e && e.name === 'AbortError') return; try { await navigator.clipboard.writeText(text + ' ' + link); $('kMsg').textContent = 'Copied. Paste it in a text to them.'; $('kMsg').className = 'msg ok'; } catch (x) {} }
-  };
-}
-
-// Places they've booked before (newest first): the 3 latest as buttons, every one in the dropdown.
-function venues(v) {
-  const short = w => w.split(',')[0].trim() || w, first = w => short(w).toLowerCase().split(/\s+/).slice(0, 2).join(' ');
-  v = (v || []).slice();   // booked here, newest first; then places John already played for them
-  (CFG.knownVenues || []).forEach(k => { const i = v.findIndex(w => first(w) === first(k));
-    if (i < 0) v.push(k); else if (!v[i].includes(',')) v[i] = k; });
-  const pick = w => { $('where').value = w; paint(); $('past').value = ''; };
-  $('venues').innerHTML = '';
-  v.slice(0, 3).forEach(w => { const c = document.createElement('button'); c.type = 'button'; c.className = 'chip'; c.textContent = short(w);
-    c.onclick = () => pick(w); $('venues').appendChild(c); });
-  $('pastWrap').hidden = v.length < 2;
-  $('pastLbl').textContent = `All previous venues (${v.length})`;
-  $('past').innerHTML = '<option value="">Pick a venue</option>';
-  v.forEach(w => { const o = document.createElement('option'); o.value = w; o.textContent = w; $('past').appendChild(o); });
-  $('past').onchange = () => { if ($('past').value) pick($('past').value); };
-}
-
-function render(r) {
-  reloadDone();
-  venues(r.venues);
-  booked = new Set((r.upcoming || []).filter(e => !e.cancelled && e.status !== 'declined').map(e => e.date)); drawCal();
-  const L = $('list'); L.innerHTML = '';
-  const up = (r.upcoming || []).sort((a,b) => (a.date + a.start).localeCompare(b.date + b.start));
-  if (!up.length) { L.innerHTML = '<li class="empty-list">Nothing booked yet. Pick a date above.</li>'; return; }
-  up.forEach(e => {
-    const d = parse(e.date), li = document.createElement('li'); if (e.cancelled) li.className = 'cx'; else if (e.status === 'declined') li.className = 'dx';
-    const dd = document.createElement('div'); dd.className = 'd'; dd.innerHTML = `${d.getDate()}<small>${MON[d.getMonth()]}</small>`;
-    const w = document.createElement('div'); w.className = 'w'; w.textContent = e.where;
-    const s = document.createElement('span'); s.textContent = e.cancelled ? 'Cancelled' : `${DOW[d.getDay()]}, ${t12(e.start)} to ${t12(e.end)}`; w.appendChild(s);
-    if (!e.cancelled) { const st = document.createElement('span'); const k = e.status || 'confirmed';
-      st.className = 'st ' + (k === 'pending' ? 'st-wait' : k === 'declined' ? 'st-no' : 'st-ok');
-      st.textContent = k === 'pending' ? 'Waiting on John' : k === 'declined' ? "John can't make this one" : 'Confirmed by John \u2713'; w.appendChild(st); }
-    li.append(dd, w);
-    if (!e.cancelled) { const acts = document.createElement('div'); acts.className = 'acts';
-      const c = document.createElement('button'); c.className = 'x'; c.textContent = 'Change'; c.onclick = () => startEdit(e);
-      const x = document.createElement('button'); x.className = 'x'; x.textContent = 'Cancel'; x.onclick = () => cancel(e, x);
-      acts.append(c, x); li.appendChild(acts); } else li.appendChild(document.createElement('span'));
-    L.appendChild(li);
-  });
-}
-
-async function call(body) {
-  if (!live) return demo(body);
-  if (body && PREVIEW) return {ok: false, error: 'Preview only. Nothing was saved.'};
-  const r = body ? await fetch(API, {method: 'POST', body: JSON.stringify(Object.assign({k: KEY}, me ? {by: me} : {}, body))})
-                 : await fetch(`${API}?k=${encodeURIComponent(KEY)}`);
-  return r.json();
-}
-
-let demoData = {upcoming: [{id:'1', date: ymd(new Date(Date.now()+86400000)), start: CFG.defaultStart, end:'21:00', where: CFG.cities[0] || 'Venue', status:'confirmed'}], venues: CFG.cities};
-function demo(b) { if (b && b.action === 'edit') { const x = demoData.upcoming.find(u => u.id === b.id); Object.assign(x, {date: b.date, start: b.start, end: b.end || x.end, where: b.where}); }
-  if (b && !b.action) (b.dates || [b.date]).forEach(dd => demoData.upcoming.push({id: String(Math.random()), date: dd, start: b.start, end: b.end || String((+b.start.slice(0,2)+2)%24).padStart(2,'0')+b.start.slice(2), where: b.where}));
-  return Promise.resolve(Object.assign({ok: true}, demoData)); }
-
-async function cancel(e, btn) {
-  if (!confirm(`Cancel ${e.where} on ${e.date}?`)) return;
-  btn.disabled = true;
-  try { const r = await call({action: 'cancel', id: e.id}); if (!r.ok) throw new Error(r.error); render(r); msg('Cancelled. It\'s marked on my calendar.', 'ok'); }
-  catch (x) { btn.disabled = false; msg(x.message || 'Could not cancel. Text John.', 'err'); }
-}
-
-function startEdit(e) {
-  editing = e; picked.clear(); picked.add(e.date);
-  const d = parse(e.date); view = new Date(d.getFullYear(), d.getMonth(), 1);
-  $('start').value = e.start; $('end').value = e.end; $('where').value = e.where; $('note').value = '';
-  $('editTxt').textContent = `Changing ${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()} at ${e.where}`;
-  $('editing').hidden = false; $('calHint').textContent = '(pick the new date)'; $('go').textContent = 'Save changes'; msg('');
-  drawCal(); paint(); $('f').scrollIntoView({behavior: 'smooth', block: 'start'});
-}
-function stopEdit() { editing = null; $('editing').hidden = true; $('calHint').textContent = '(tap as many as you want)'; $('go').textContent = 'Lock it in'; picked.clear(); drawCal(); paint(); }
-$('editStop').onclick = stopEdit;
-
-function msg(t, k) { $('msg').textContent = t; $('msg').className = 'msg ' + (k || ''); }
-
-$('f').addEventListener('submit', async ev => {
-  ev.preventDefault();
-  const b = {dates: [...picked].sort(), start: $('start').value, end: $('end').value, where: $('where').value.trim(), note: $('note').value.trim()};
-  if (TEAM.length > 1 && !me) return msg('Tap your name at the top first.', 'err'), $('meWrap').scrollIntoView({block: 'center'});
-  if (!b.dates.length) return msg('Tap at least one date on the calendar.', 'err'), $('cal').scrollIntoView({block: 'center'});
-  if (!b.start) return msg('Add a start time.', 'err'), $('start').scrollIntoView({block: 'center'});
-  if (!b.where) return msg('Add where it is.', 'err'), $('where').scrollIntoView({block: 'center'});
-  if (editing) {
-    $('go').disabled = true; $('go').textContent = 'Saving...'; msg('');
-    try {
-      const r = await call({action: 'edit', id: editing.id, date: b.dates[0], start: b.start, end: b.end, where: b.where, note: b.note});
-      if (!r.ok) { if (r.error === 'bad link') return locked(); throw new Error(r.error); }
-      render(r); stopEdit(); $('bib').classList.add('locked'); msg("Saved. You'll see it confirmed here once I check the change.", 'ok');
-    } catch (x) { msg(x.message || "That didn't go through. Try again or text John.", 'err'); $('go').textContent = 'Save changes'; }
-    $('go').disabled = false; return;
-  }
-  $('go').disabled = true; $('go').textContent = 'Locking in...'; msg('');
-  try {
-    const r = await call(b); if (!r.ok) { if (r.error === 'bad link') return locked(); throw new Error(r.error); }
-    $('bib').classList.add('locked'); render(r);
-    const n = b.dates.length; picked.clear(); quickOff(); drawCal();
-    msg(n === 1 ? `Booked. It's on my calendar, and you'll see it confirmed here once I check it.` : `Booked ${n} dates. They're on my calendar, and you'll see each one confirmed here.`, 'ok');
-    $('note').value = ''; $('end').value = '';
-  } catch (x) { msg(x.message || 'That didn\'t go through. Try again or text John.', 'err'); }
-  $('go').disabled = false; $('go').textContent = 'Lock it in';
-});
-
-function locked() { document.querySelector('main').innerHTML = '<h1>' + CFG.headline + '</h1><p class="lede" style="margin-top:20px">This page is for ' + CFG.booker + '. Use the link John sent you.</p>'; }
-(function welcome() {   // first open: walk the booker through Add to Home Screen (iPhone Safari / other browsers)
-  const standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
-  let done = false; try { done = localStorage.getItem('jv_home') === '1'; } catch (e) {}
-  if (standalone || done || !KEY) return;
-  const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua), inApp = /Instagram|FBAN|FBAV|Line\/|Snapchat|TikTok/i.test(ua);
-  const notSafari = ios && /CriOS|FxiOS|EdgiOS/.test(ua);
-  const share = '<svg viewBox="0 0 24 24" fill="none" stroke="#4da3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
-  const plus = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
-  let steps;
-  if (inApp) steps = ['Tap the <b>⋯</b> menu at the top', 'Choose <b>Open in Safari</b> (or Open in browser)', 'Then follow the 3 steps that show up there'];
-  else if (ios && !notSafari) steps = [`Tap the <span class="ico">${share} <b>Share</b></span> button (bottom of the screen; if you don't see it, tap the ⋯ first)`,
-                                       `Scroll down and tap <span class="ico">${plus} <b>Add to Home Screen</b></span>`, 'Tap <b>Add</b> (top right)'];
-  else if (ios) steps = [`Tap the <span class="ico">${share} <b>Share</b></span> button`, `Tap <span class="ico">${plus} <b>Add to Home Screen</b></span>`, 'Tap <b>Add</b>'];
-  else steps = ['Tap the <b>⋮</b> menu (top right)', 'Tap <b>Add to Home screen</b> or <b>Install app</b>', 'Tap <b>Add</b>'];
-  $('wSteps').innerHTML = steps.map(x => `<li><span>${x}</span></li>`).join('');
-  $('welcome').hidden = false;
-  const close = keep => { $('welcome').hidden = true; if (keep) try { localStorage.setItem('jv_home', '1'); localStorage.setItem('jv_tip', '1'); } catch (e) {} };
-  $('wDone').onclick = () => close(true); $('wLater').onclick = () => close(false);
-})();
-(function tip() {
-  if (!$('welcome').hidden) return;   // the welcome sheet already covers this
-  const standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
-  let seen = false; try { seen = localStorage.getItem('jv_tip') === '1'; } catch (e) {}
-  if (standalone || seen) return;
-  $('tip').hidden = false;
-  $('tipOk').onclick = () => { $('tip').hidden = true; try { localStorage.setItem('jv_tip', '1'); } catch (e) {} };
-})();
-drawCal(); paint();
-if (live && !KEY) locked();
-else call().then(r => r.ok ? render(r) : r.error === 'bad link' ? locked() : ($('list').innerHTML = '<li class="empty-list">Could not load the schedule. Text John.</li>'))
-      .catch(() => $('list').innerHTML = '<li class="empty-list">Could not load the schedule. Check your connection.</li>');
-</script>
-<script>
-document.getElementById('j316-btn').addEventListener('click',function(){var t=document.getElementById('j316-text'),o=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',o?'true':'false');t.hidden=!o;});
-</script>
+<div class="sheet-bg" id="bring" role="dialog" aria-modal="true" aria-labelledby="bringT" hidden><div class="sheet">
+<h3 id="bringT">You're in. Now bring one friend.</h3>
+<p id="bringP">Everybody has that one friend who "doesn't run." Perfect. That's the whole club.</p>
+<button type="button" class="big send" id="send2">Send this to a friend</button>
+<button type="button" class="later" id="bringNo">Maybe later</button>
+</div></div>
+<div class="sheet-bg" id="storySheet" role="dialog" aria-modal="true" aria-labelledby="storyT" hidden><div class="sheet">
+<h3 id="storyT">Post it on your story</h3>
+<ol><li>Screenshot the run card on this page.</li><li>Post it to your Instagram story.</li><li>Add a <b>Link</b> sticker and paste your link (it's copied).</li><li>Tag @runclub4mfsthatdontrun.</li></ol>
+<button type="button" class="big send" id="storyCopy">Copy my link</button>
+<button type="button" class="later" id="storyNo">Done</button>
+</div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script>var __defProp=Object.defineProperty;var __name=(target,value)=>__defProp(target,"name",{value,configurable:true});const CFG={"slug":"la","client":"Run Club For MFs That Don't Run","url":"https://shows.itsjohnvon.com/la/","api":"https://runclub.johnvonproductions.com","ig":"runclub4mfsthatdontrun","schedule":[{"dow":3,"time":"19:00","city":"Tampa"},{"dow":6,"time":"09:30","city":"St. Pete"}]};const VERSION="20261202-025850";const $=__name(id=>document.getElementById(id),"$");const LIVE_HOST=location.hostname==="shows.itsjohnvon.com";const qs=new URLSearchParams(location.search);const API=LIVE_HOST?CFG.api:/^http:\/\/(127(\.0){2}\.1|localhost):\d+$/.test(qs.get("api")||"")?qs.get("api"):"";const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};const SK="rc_"+CFG.slug;fetch(location.pathname+"?check="+Date.now(),{cache:"no-store"}).then(r=>r.text()).then(t=>{const m=t.match(/VERSION\s*=\s*["']([\w-]+)["']/);if(m&&m[1]!==VERSION){let done=null;try{done=sessionStorage.getItem("rc_v")}catch(e){}if(done!==m[1]){try{sessionStorage.setItem("rc_v",m[1])}catch(e){}location.replace(location.pathname+"?v="+Date.now()+(qs.get("r")?"&r="+qs.get("r"):""))}}}).catch(()=>{});if(store.get("jv_k"))$("crew").hidden=false;const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];const DAYF=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];const dt=__name(s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)},"dt");const t12=__name(s=>{let[h,m]=s.split(":").map(Number);const ap=h>=12?"PM":"AM";h=h%12||12;return m?`${h}:${String(m).padStart(2,"0")} ${ap}`:`${h} ${ap}`},"t12");const ymd=__name(d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,"ymd");function localRuns(){const out=[],now=new Date;for(let i=0;i<21&&out.length<3;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);CFG.schedule.forEach(s=>{if(d.getDay()!==s.dow)return;const[h,m]=s.time.split(":").map(Number);if(new Date(d.getFullYear(),d.getMonth(),d.getDate(),h+2,m)>now)out.push({run:ymd(d),date:ymd(d),time:s.time,city:s.city,dj:false,spot:"",going:0})})}return out.slice(0,3)}__name(localRuns,"localRuns");let S={runs:localRuns(),board:[],me:null};let token=store.get(SK+"_t")||"";const myCode=__name(()=>S.me&&S.me.code||store.get(SK+"_c")||"","myCode");const shareUrl=__name(()=>CFG.url+(myCode()?"?r="+myCode():""),"shareUrl");const soon=__name(r=>r.date===ymd(new Date)?+r.time.slice(0,2)>=16?"tonight":"today":"","soon");const when=__name(r=>`${soon(r)||DOW[dt(r.date).getDay()]+", "+MON[dt(r.date).getMonth()]+" "+dt(r.date).getDate()} at ${t12(r.time)}${r.city?" in "+r.city:""}`,"when");const shareText=__name(()=>{const r=S.runs[0];return`Found a run club for people who don't run 😂 ${r?"Next one is "+when(r)+(r.dj?", and DJ JohnVon is on the decks":"")+".":""} Walk, jog, whatever. Pull up with me 🏃`},"shareText");function toast(t){const T=$("toast");T.textContent=t;T.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>T.hidden=true,2200)}__name(toast,"toast");async function copy(text){try{await navigator.clipboard.writeText(text);return true}catch(e){}const a=document.createElement("textarea");a.value=text;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:-100px;opacity:0";document.body.appendChild(a);a.select();a.setSelectionRange(0,text.length);let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();return ok}__name(copy,"copy");async function share(){const url=shareUrl(),text=shareText();if(navigator.share){try{await navigator.share({title:CFG.client,text,url});return}catch(e){if(e&&e.name==="AbortError")return}}if(await copy(text+" "+url))toast("Copied. Paste it to a friend.");else prompt("Copy this and send it:",text+" "+url)}__name(share,"share");function paintShare(){$("sms").href="sms:&body="+encodeURIComponent(shareText()+" "+shareUrl())}__name(paintShare,"paintShare");function paint(){const runs=S.runs,r=runs[0],mine=new Set(S.me&&S.me.rsvp||[]);if(r){const d=dt(r.date);$("nextLbl").textContent=r.dj?"NEXT RUN + DJ SET":"NEXT RUN";$("bDj").textContent=r.dj?"DJ JOHNVON":"RUN CLUB";$("bDay").textContent=DOW[d.getDay()];$("bDate").textContent=soon(r)?`${soon(r)} · ${MON[d.getMonth()]} ${d.getDate()}`:`${DAYF[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}`;$("bCity").textContent=r.city||"Tampa Bay";$("bTime").textContent=t12(r.time);if(r.spot){const name=r.spot.split(",")[0];$("bSpot").innerHTML="";$("bSpot").append(document.createTextNode("Meet at "+name+" · "));const a=document.createElement("a");a.href="https://maps.google.com/?q="+encodeURIComponent(r.spot);a.target="_blank";a.rel="noopener";a.textContent="Map";$("bSpot").append(a)}else $("bSpot").textContent="Spot drops on IG first.";const g=r.going||0;$("going").innerHTML=g?`<b>${g}</b> ${g===1?"person is":"people are"} coming.`:"Be the first one in.";const isIn=mine.has(r.run);$("coming").textContent=isIn?"You're in ✓":"I'm coming";$("coming").classList.toggle("in",isIn);$("coming").setAttribute("aria-pressed",isIn?"true":"false")}const more=$("more");more.innerHTML="";runs.slice(1).forEach(x=>{const d=dt(x.date),li=document.createElement("li"),isIn=mine.has(x.run);li.innerHTML=`<div class="d">${DOW[d.getDay()]}<small>${MON[d.getMonth()]} ${d.getDate()}</small></div><div class="w"></div><button type="button"></button>`;li.querySelector(".w").textContent=`${t12(x.time)} · ${x.city||"Tampa Bay"}${x.dj?" + DJ set":""}`;const sp=document.createElement("span");sp.textContent=x.going?`${x.going} coming`:x.spot?x.spot.split(",")[0]:"Spot drops on IG";li.querySelector(".w").append(sp);const b=li.querySelector("button");b.textContent=isIn?"In ✓":"I'm in";b.classList.toggle("in",isIn);b.onclick=()=>rsvp(x,isIn);more.append(li)});more.hidden=runs.length<2;const n=S.me&&S.me.brought||0;$("brought").textContent=n;$("broughtTxt").innerHTML="";$("broughtTxt").append(document.createTextNode(`You've brought ${n} ${n===1?"person":"people"}.`));const sub=document.createElement("span");sub.textContent=!S.me?"Your link counts everyone it brings.":n?"Keep going. The board resets every month.":`Your link counts everyone it brings. You're Runner #${S.me.num}${S.me.name?" ("+S.me.name+")":""}.`;$("broughtTxt").append(sub);const B=$("board");B.innerHTML="";if(!S.board.length)B.innerHTML='<li class="empty">Nobody yet. Be the first name up here.</li>';S.board.forEach(x=>{const li=document.createElement("li");if(x.me)li.className="me";const s=document.createElement("span");s.textContent=x.name;const e=document.createElement("em");e.textContent=`${x.n} brought`;li.append(s,e);B.append(li)});if(S.month){const[y,m]=S.month.split("-").map(Number);$("boardSub").textContent=`${["January","February","March","April","May","June","July","August","September","October","November","December"][m-1]}. Top 10. Bragging rights only.`}if(S.me&&S.me.name&&!$("name").value)$("name").value=S.me.name;paintShare()}__name(paint,"paint");async function call(path,body){const c=new AbortController,t=setTimeout(()=>c.abort(),9e3);try{const r=await fetch(API+path,{method:"POST",body:JSON.stringify(body),headers:{"content-type":"text/plain"},signal:c.signal});const j=await r.json();if(!j.ok)throw new Error(j.err||"Try again.");return j}finally{clearTimeout(t)}}__name(call,"call");function take(j){S=j;if(j.t){token=j.t;store.set(SK+"_t",j.t)}if(j.me){store.set(SK+"_c",j.me.code);if(qs.get("r")!==j.me.code){const u=new URL(location.href);u.searchParams.set("r",j.me.code);u.searchParams.delete("v");history.replaceState(null,"",u.pathname+u.search)}}paint()}__name(take,"take");async function hello(){if(!API){paint();return}try{take(await call("/api/hello",{t:token||void 0,r:(qs.get("r")||"").toLowerCase()||void 0}))}catch(e){paint()}}__name(hello,"hello");let busy=false;async function rsvp(r,undo){if(busy)return;if(!API){$("msg").textContent="Preview: nothing is saved here.";if(!undo)$("bring").hidden=false;return}busy=true;$("coming").disabled=true;$("msg").className="msg";$("msg").textContent=undo?"Taking you off...":"Saving your spot...";try{if(!token)await hello();const nm=$("name").value.trim();take(await call("/api/rsvp",{t:token,run:r.run,name:nm||(S.me&&S.me.name?void 0:""),undo:!!undo}));$("msg").textContent=undo?"Off the list. We'll miss you.":nm&&S.me&&!S.me.name?"You're in. (That name can't go on the board, so you're Runner #"+S.me.num+".)":"You're in.";if(!undo){$("bring").hidden=false;$("send2").focus()}}catch(e){$("msg").className="msg err";$("msg").textContent=e.name==="AbortError"?"No signal? Try again in a sec.":e.message}finally{busy=false;$("coming").disabled=false}}__name(rsvp,"rsvp");$("coming").onclick=()=>{const r=S.runs[0];if(r)rsvp(r,(S.me&&S.me.rsvp||[]).includes(r.run))};$("send").onclick=share;$("send2").onclick=async()=>{await share();$("bring").hidden=true};$("bringNo").onclick=()=>$("bring").hidden=true;$("copy").onclick=async()=>toast(await copy(shareUrl())?"Link copied":"Could not copy. Long-press the address bar.");$("story").onclick=async()=>{await copy(shareUrl());$("storySheet").hidden=false};$("storyCopy").onclick=async()=>toast(await copy(shareUrl())?"Link copied. Paste it in the Link sticker.":"Could not copy.");$("storyNo").onclick=()=>$("storySheet").hidden=true;["bring","storySheet"].forEach(id=>$(id).addEventListener("click",e=>{if(e.target.id===id)$(id).hidden=true}));document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("bring").hidden=true;$("storySheet").hidden=true}});$("j316-btn").addEventListener("click",function(){const t=$("j316-text"),o=this.getAttribute("aria-expanded")!=="true";this.setAttribute("aria-expanded",o?"true":"false");t.hidden=!o});if(!LIVE_HOST&&!API&&window.top===window){const t=document.createElement("div");t.textContent="PREVIEW, not live";t.style.cssText="position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:999;background:#FFD400;color:#000;font:800 12px/1 Archivo,sans-serif;letter-spacing:.08em;padding:9px 14px;border-radius:999px;pointer-events:none";document.body.appendChild(t)}hello();</script>
 </body>
 </html>
